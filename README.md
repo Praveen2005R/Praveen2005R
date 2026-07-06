@@ -1,4 +1,4 @@
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hi, I'm **Praveen Ramasamy**
+# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hi, I'm **Praveen R**
 
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=900&lines=B.Tech+Student;Aspiring+DevOps+Engineer;Cloud+%7C+Python+%7C+AI+Enthusiast;Building+Projects+That+Solve+Real+Problems;Always+Learning+Something+New+🚀" />
